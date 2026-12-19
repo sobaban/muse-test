@@ -1,0 +1,3 @@
+Hello, GitHub.
+This is a tiny sample text
+for the wordcount tool.
