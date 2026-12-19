@@ -14,7 +14,7 @@ cat sample.txt | python3 wordcount.py
 ```
 lines: 3
 words: 12
-chars: 58
+chars: 66
 ```
 
 ## テスト
